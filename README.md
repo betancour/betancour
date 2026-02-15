@@ -1,9 +1,10 @@
 <div align="center">
-  <h1>👋 Hello, I'm Yitzhak</h1>
+  <h1>Yitzhak</h1>
+  <p><strong>Software Engineer — Backend · Distributed Systems · Cloud</strong></p>
 
-  <p>Thanks for stopping by and checking out my GitHub profile! 👨‍💻</p>
+  <p>Experienced in designing and operating reliable, scalable backend services and APIs. Passionate about clean design, observability, and shipping high-quality software.</p>
 
-  <h2>Languages and Tools</h2>
+  <h2>Tech stack</h2>
 
   <p>
     <a href="https://golang.org/">
@@ -29,5 +30,16 @@
     </a>
   </p>
 
-  <p>I'm passionate about coding and enjoy working with a variety of programming languages and tools. Feel free to explore my repositories to see some of my projects and contributions.</p>
+  <h2>Highlights</h2>
+  <ul>
+    <li>Design and build scalable microservices and distributed systems</li>
+    <li>Performance optimization, observability, and production reliability</li>
+    <li>Automation, CI/CD, and pragmatic engineering practices</li>
+  </ul>
+
+  <h2>Featured</h2>
+  <p>Explore repositories for production services, tooling, and experiments demonstrating system design and practical engineering.</p>
+
+  <h2>Contact</h2>
+  <p>Open to collaboration and new opportunities — connect via GitHub.</p>
 </div>
